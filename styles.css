@@ -1,0 +1,37 @@
+body {
+    background-color: #f4f1ea;
+}
+
+* {
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+.movie-card {
+    border: 2px solid #333333;
+    padding: 20px;
+    margin: 40px;
+    background-color: white;
+}
+
+.poster {
+    max-height: 100%;
+    max-width: 100%;
+}
+
+#top-movies {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.movie-title {
+    color: darkred;
+}
+
+h1 {
+    color: navy;
+}
